@@ -11,4 +11,4 @@ There are fields of energy that connect the World Stones, the Ship Stones, the u
 **Renders** force their will on lines of energy, rearranging them to suit their immediate needs. They can produce impressive effects, but risk backlash when they push to hard.
 
 ### Talents
-Some individuals have a native ability to bend reality in som specific way. Some talents run in families, some show up after exposure to strange forces, and some arejust there.
+Some individuals have a native ability to bend reality in some specific way. Some talents run in families, some show up after exposure to strange forces, and some arejust there.
