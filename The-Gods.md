@@ -17,3 +17,4 @@ These rituals range from a simple rhyme to call rain when it might otherwise sta
 
 ## Touched by a god
 
+On occasion, a god will gift a corporeal being with a mote of their divine spark. This gift grants the touched being some power or ability beyond the capabilities of mundane beings. 
