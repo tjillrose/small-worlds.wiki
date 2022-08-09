@@ -1,6 +1,16 @@
-(all names are provisional or placeholders. Definitely not going to use hackers and script kiddies)
-### Weavers 
-Inspired by the complex motions of the worlds, true weavers seek out patterns of movement, sound, and substance that resonate with reality itself. They discover or create complex formulas that can rearrange the natural of order in their immediate vicinity. Most seek a deeper understanding of the universe through their pursuit of these patterns. Every time a weaver explores a new pattern, she courts disaster. There are stories of Worlds ripped apart by unlucky weavers making a new discovery.
+There are several ways to practice magic in the Worlds: Casting, Channeling, Shaping, and Devising. 
+
+### Casting
+The most common type of formalized magic is the casting of spells. A spell is a (usually) complicated ritual comprising some combination of verbalizations, gestures, and materials. These rituals take anywhere from a few seconds to multiple days to perform. Some take effect instantly, while others are triggered by some preset event. 
+
+Casting can be unpredictable in the Flow, unless the caster is attuned to some manifestation of Petraphor. In the Void, casting simply does not work without such attunement.
+
+
+
+
+
+### Pattern Weavers and Casters
+.
 
 Script kiddies don't care about the how or the why. They learn the formulas by rote and use them to get what they want. As long as they use them as directed, the risks are small. Most mistakes result in nothing happening. Most mistakes.
 
