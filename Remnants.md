@@ -1,0 +1,1 @@
+Gods' intervention in human affairs most commonly takes the form of 
