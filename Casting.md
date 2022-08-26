@@ -1,0 +1,1 @@
+The magic of casting is born of the fact that once something has happened a certain way once, it is more likely to happen that way again. This effect is more pronounced in an area 
