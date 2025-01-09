@@ -2,12 +2,12 @@ The suns give light, and through that light, life. It's only natural that the pe
 
 How could the suns not respond to this? Become what their worshippers need. What their worshippers hope. What they desire?
 
-However the gods came to be, they exist now.  Thy don't need your belief. They don't need your prayers. But if you don't pray to them, and others do, what might they become? Might they turn their backs on you, or, maybe worse, turn their faces to you? It's better not to take that chance.
+However the gods came to be, they exist now.  They don't need your belief. They don't need your prayers. But if you don't pray to them, and others do, what might they become? Might they turn their backs on you, or, maybe worse, turn their faces to you? It's better not to take that chance.
 
 ***
 
 
-Anyone can talk to the gods, and sometimes the gods answers. In most sects, one needs no special connection to their god to be a priest. One simply needs devotion and a willingness to study the god, and pray to them. Gods seldom intervene directly and obviously in the affairs of humans. Instead they tend to use subtle influence, or act through the intermediaries of their priests and worshippers. 
+Anyone can talk to the gods, and sometimes the gods answer. In most sects, one needs no special connection to their god to be a priest. One simply needs devotion and a willingness to study the god, and pray to them. Gods seldom intervene directly and obviously in the affairs of humans. Instead they tend to use subtle influence, or act through the intermediaries of their priests and worshippers. 
 
 ## Invoking a god
 
@@ -25,8 +25,4 @@ Gods do not generally communicate directly with mortals. When they do, it is gen
 
 Less frequently, they communicate to an individual in the form of visions, or even words.
 
-On very rare occasions though, a god chooses to communicate more directly, and creates a vessel to briefly occupy, so that they may speak directly to multiple people. This vessel is usually a human body, resembling the humans that they are appearing to. They speak, and occasionally even take action. Then they depart, leaving an empty vessel. Those vessels are referred to as remnants.
-
-Remnants often collapse, having essentially the mind of a newborn infant, but lacking the plasticity of a baby, and unable to learn even to control their body. Some, though, have the knowledge of an adult. They speak the local language. They may or may not have the skills for a trade. They are mostly indistinguishable from a normal human with retrograde amnesia.
-
-Some religions revere these remnants, other send them away as quickly as possible.
+On very rare occasions though, a god chooses to communicate more directly, and creates a vessel to briefly occupy, so that they may speak directly to multiple people. This vessel is usually a human body, resembling the humans that they are appearing to. They speak, and occasionally even take action. Then they depart, leaving an empty vessel. Those vessels are referred to as [remnants](Remnants).
