@@ -6,7 +6,7 @@ The most common type of formalized magic is the casting of spells. A spell is a 
 Casting can be unpredictable in the Flow, unless the caster is attuned to some manifestation of Petraphor. In the Void, casting simply does not work without such attunement.
 
 ### Devisers
-Devisers creations are powered by Petraphor—most by calcs, but some by Grains, or even Dust. 
+Deviser&rsquo;s creations are powered by Petraphor—most by calcs, but some by Grains, or even Dust. 
 
 
 
